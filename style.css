@@ -1,0 +1,14 @@
+button{
+    padding: 20px;
+    margin: 50px;
+    background-color: black;
+    border-radius: 7px;
+    transition: all ease-in-out 0.4s;
+}
+a{
+    text-decoration: none;
+      color: rgb(27, 194, 63);
+}
+button:hover{
+    transform:scaleY(.6);
+}

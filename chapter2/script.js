@@ -1,0 +1,22 @@
+let message;
+message = "Maaz Ansari";
+alert(message);
+let age;
+age = "16 Years old";
+alert(age);
+let web;
+web = "I am Web Developer";
+alert(web);
+let last;
+last = "PIZZA\nPIZZ\nPIZ\nPI\nP";
+alert(last);
+let thes;
+thes = "My email Adress is example@example.com";
+alert(thes);
+let word;
+word = "I Am trying learn from the Book A smarter\n way to learn Javascript";
+alert(word);
+document.write("Yah! I can write HTML content through JavaScript");
+  var myString = "▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬";
+  alert(myString);
+  
